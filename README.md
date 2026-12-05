@@ -26,7 +26,7 @@
 I'm a product-minded software developer passionate about building 
 modern, intuitive, scalable, and meaningful digital experiences.
 
-My interests extend beyond writing code — from designing user-centric 
+My interests extend beyond writing code, from designing user-centric 
 interfaces and developing robust applications to exploring infrastructure, 
 product strategy, and the complete software development lifecycle.
 
@@ -65,7 +65,7 @@ product strategy, and the complete software development lifecycle.
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,supabase,firebase,sqlite&theme=dark&perline=7" alt="Databases" />
+    <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,firebase&theme=dark&perline=7" alt="Databases" />
   </a>
 </p>
 
@@ -73,15 +73,7 @@ product strategy, and the complete software development lifecycle.
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,linux,bash,githubactions,gitlab,aws,gcp,azure,cloudflare,vercel,terraform,jenkins&theme=dark&perline=7" alt="DevOps and Cloud Technologies" />
-  </a>
-</p>
-
-### Testing, Monitoring & Quality Assurance
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=jest,vitest,cypress,selenium,sentry,grafana,prometheus&theme=dark&perline=7" alt="Testing and Monitoring" />
+    <img src="https://skillicons.dev/icons?i=docker,nginx,linux,bash,githubactions,gitlab,cloudflare,vercel&theme=dark&perline=7" alt="DevOps and Cloud Technologies" />
   </a>
 </p>
 
