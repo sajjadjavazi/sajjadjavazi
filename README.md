@@ -1,6 +1,10 @@
 
 <!-- ==================== HEADER ==================== -->
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:4338ca,100:6366f1&height=200&section=header&text=Sajjad%20Javazi&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Engineering%20%E2%80%A2%20Design%20%E2%80%A2%20Product&descAlignY=60&descSize=18" />
+</p>
+
 <h1 align="center">Hey there, I'm Sajjad 👋</h1>
 
 <h3 align="center">
